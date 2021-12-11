@@ -14,23 +14,24 @@ $ ssh-add -K ~/.ssh/id_rsa
 -----
 $ vim ~/.ssh/config
 
-# my account abilists
-Host github.com
-HostName github.com 
-User abilists 
-AddKeysToAgent yes 
-#UseKeychain yes 
-IdentityFile ~/.ssh/id_rsa
-	
-# my account minziappa
-Host github.com-minziappa
-HostName github.com 
-User minziappa
-AddKeysToAgent yes 
-#UseKeychain yes 
-IdentityFile ~/.ssh/id_rsa2
 
-Pull 할때 아래와 같이
-URL : git@github.com-minziappa:minziappa/abilists_client.git
-URL : github.com-minziappa
-Repository path : minziappa/abilists_client.git
+# my account abilists  
+Host github.com  
+HostName github.com  
+User abilists  
+AddKeysToAgent yes  
+#UseKeychain yes  
+IdentityFile ~/.ssh/id_rsa  
+	
+# my account minziappa  
+Host github.com-minziappa  
+HostName github.com   
+User minziappa  
+AddKeysToAgent yes   
+#UseKeychain yes   
+IdentityFile ~/.ssh/id_rsa2  
+
+Pull 할때 아래와 같이  
+URL : git@github.com-minziappa:minziappa/abilists_client.git  
+URL : github.com-minziappa  
+Repository path : minziappa/abilists_client.git  
